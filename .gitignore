@@ -1,0 +1,14 @@
+.env
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.log
+logs/
+data/raw/
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+share/
